@@ -1,0 +1,22 @@
+{
+  "name": "madx-animated-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "validate": "node profile/validate.mjs",
+    "preview": "node profile/preview.mjs"
+  },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "@xmldom/xmldom": "0.9.12",
+    "sharp": "0.35.6",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  }
+}

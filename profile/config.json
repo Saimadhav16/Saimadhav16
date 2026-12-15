@@ -1,0 +1,115 @@
+{
+  "person": {
+    "name": "Nooka Sai Madhav",
+    "displayName": "MADHAV",
+    "username": "Saimadhav16",
+    "role": "Software Developer | AI Enthusiast",
+    "education": "Information Technology Undergraduate",
+    "batch": "2027",
+    "summary": "Nooka Sai Madhav is an Information Technology undergraduate focused on software development, AI-powered applications and continuous learning."
+  },
+  "brand": {
+    "name": "MADX Technologies",
+    "shortName": "MADX",
+    "tagline": "Intelligence Beyond Limits",
+    "motto": "Building technology with purpose.",
+    "ambition": "My long-term ambition is to build useful technology products and grow the MADX Technologies vision.",
+    "statement": [
+      "Think beyond limits.",
+      "Build beyond expectations."
+    ],
+    "focusAreas": [
+      "Artificial Intelligence",
+      "Software Development",
+      "Developer Tools",
+      "Intelligent Automation"
+    ]
+  },
+  "contact": {
+    "github": "https://github.com/Saimadhav16",
+    "linkedin": "https://linkedin.com/in/saimadhav-nooka-6689a8304",
+    "email": "mailto:nookasaimadhav@gmail.com"
+  },
+  "avatarPath": "profile/avatar.webp.png",
+  "skills": [
+    { "name": "Java", "icon": "siJava" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "C", "icon": "siC" },
+    { "name": "JavaScript", "icon": "siJavascript" },
+    { "name": "HTML5", "icon": "siHtml5" },
+    { "name": "CSS3", "icon": "siCss" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "MySQL", "icon": "siMysql" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "VS Code", "icon": "siVisualstudiocode" },
+    { "name": "SAP ABAP Cloud", "icon": "siSap" },
+    { "name": "Power BI", "icon": "siPowerbi" }
+  ],
+  "about": [
+    "Developing AI-powered applications.",
+    "Improving Java, DSA and full-stack skills.",
+    "Exploring Machine Learning and Generative AI.",
+    "Building practical software projects.",
+    "Growing the MADX Technologies vision.",
+    "Information Technology Undergraduate | 2027 Batch."
+  ],
+  "projects": [
+    {
+      "name": "OA-Sense AI",
+      "description": "AI-assisted multimodal system for early screening of osteoarthritis risk markers.",
+      "stack": ["React", "TypeScript", "Python", "MediaPipe Pose", "ML"],
+      "repositoryCandidates": ["oa-sense-ai-project", "oa-sense-ai"]
+    },
+    {
+      "name": "Online Food Ordering",
+      "description": "A web application focused on the online food-ordering experience.",
+      "stack": [],
+      "repositoryCandidates": []
+    },
+    {
+      "name": "Food Recipe Rating",
+      "description": "Machine-learning project exploring recipe data and rating patterns.",
+      "stack": ["Python", "Pandas", "NumPy", "Scikit-learn"],
+      "repositoryCandidates": []
+    },
+    {
+      "name": "MADX Technologies",
+      "description": "A technology brand concept exploring AI products, developer tools and automation.",
+      "stack": [],
+      "repositoryCandidates": []
+    }
+  ],
+  "colors": {
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "accent": "#E1141A"
+    },
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "accent": "#E1141A"
+    },
+    "contribution": [
+      "#24100F",
+      "#5A0D12",
+      "#9A1218",
+      "#E1141A",
+      "#FF5A5E"
+    ],
+    "portrait": [
+      "#1A090B",
+      "#380A0F",
+      "#5A0D12",
+      "#7C1017",
+      "#9A1218",
+      "#E1141A",
+      "#FF5A5E"
+    ]
+  }
+}
