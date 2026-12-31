@@ -12,7 +12,7 @@
 
 <h2 id="episodes">Episodes</h2>
 
-<table><thead><tr><th>Episode</th><th>Title</th><th>Logline</th><th>Stars</th></tr></thead><tbody><tr><td>S1 · E1</td><td><a href="https://github.com/Saimadhav16/MADX-Runway">MADX-Runway</a></td><td>Digital fashion and virtual try-on</td><td>—</td></tr><tr><td>S1 · E2</td><td><a href="https://github.com/Saimadhav16/Saimadhav16.github.io">Saimadhav16.github.io</a></td><td>My developer portfolio</td><td>—</td></tr><tr><td>S1 · E3</td><td><a href="https://github.com/Saimadhav16/oa-sense-ai-project">oa-sense-ai-project</a></td><td>Osteoarthritis risk screening</td><td>—</td></tr><tr><td>S1 · E4</td><td><a href="https://github.com/Saimadhav16/oa-sense-ai">oa-sense-ai</a></td><td>Osteoarthritis risk screening</td><td>—</td></tr><tr><td>S1 · E5</td><td><a href="https://github.com/Saimadhav16/StyleSense-AI-Fashion-Recommendation">StyleSense-AI-Fashion-Recommendation</a></td><td>AI fashion recommendations</td><td>—</td></tr><tr><td>S1 · E6</td><td><a href="https://github.com/Saimadhav16/Saimadhav16">Saimadhav16</a></td><td>My GitHub profile</td><td>—</td></tr></tbody></table>
+<table><thead><tr><th>Episode</th><th>Title</th><th>Logline</th><th>Stars</th></tr></thead><tbody><tr><td>S1 · E1</td><td><a href="https://github.com/Saimadhav16/Saimadhav16">Saimadhav16</a></td><td>My Developer Profile</td><td>0</td></tr><tr><td>S1 · E2</td><td><a href="https://github.com/Saimadhav16/MADX-Runway">MADX-Runway</a></td><td>Digital fashion and virtual try-on</td><td>0</td></tr><tr><td>S1 · E3</td><td><a href="https://github.com/Saimadhav16/Saimadhav16.github.io">Saimadhav16.github.io</a></td><td>My developer portfolio</td><td>0</td></tr><tr><td>S1 · E4</td><td><a href="https://github.com/Saimadhav16/oa-sense-ai-project">oa-sense-ai-project</a></td><td>AI-assisted early osteoarthritis risk screening system using computer vision and machine learning.</td><td>0</td></tr><tr><td>S1 · E5</td><td><a href="https://github.com/Saimadhav16/oa-sense-ai">oa-sense-ai</a></td><td>AI-Assisted Early Osteoarthritis Risk Screening System</td><td>0</td></tr><tr><td>S1 · E6</td><td><a href="https://github.com/Saimadhav16/StyleSense-AI-Fashion-Recommendation">StyleSense-AI-Fashion-Recommendation</a></td><td>AI-powered fashion recommendation system using Groq LLaMA 3.3 70B</td><td>2</td></tr></tbody></table>
 
 <h2>Cast</h2>
 
@@ -20,6 +20,6 @@
 
 <h2>Ratings</h2>
 
-<table><thead><tr><th>Contributions (year)</th><th>Current streak</th><th>Best (year)</th><th>Stars</th><th>Public originals</th></tr></thead><tbody><tr><td>—</td><td>—</td><td>—</td><td>—</td><td>6</td></tr></tbody></table>
+<table><thead><tr><th>Contributions (year)</th><th>Current streak</th><th>Best (year)</th><th>Stars</th><th>Public originals</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>2</td><td>6</td></tr></tbody></table>
 
-<sub>Selected projects · Active public non-forks · MADX Technologies</sub>
+<sub>Updated 2026-12-31 UTC · Active public non-forks · MADX Technologies</sub>
