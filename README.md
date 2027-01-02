@@ -1,54 +1,25 @@
-# Nooka Sai Madhav
+<a href="https://saimadhav16.github.io/"><img src="cinema/hero.svg" width="100%" alt="Nooka Saimadhav • Java developer • Open portfolio"></a>
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/hero-dark.svg"><img src="profile/cards/hero-light.svg" alt="MADHAV / Software Developer | AI Enthusiast / MADX Technologies" width="100%"></picture>
-</p>
+<p align="center"><a href="https://saimadhav16.github.io/">▶ View portfolio</a>　 ·　 <a href="#episodes">Episodes</a>　 ·　 <a href="https://linkedin.com/in/saimadhav-nooka-6689a8304">LinkedIn</a></p>
 
-**Nooka Sai Madhav** · Information Technology Undergraduate · **2027 batch**
+<h2>Continue Building</h2>
 
-Nooka Sai Madhav is an Information Technology undergraduate focused on software development, AI-powered applications and continuous learning.
+<a href="https://github.com/Saimadhav16/MADX-Runway"><img src="cinema/recent0.svg" width="24%" alt="MADX Runway"></a> <a href="https://github.com/Saimadhav16/Saimadhav16.github.io"><img src="cinema/recent1.svg" width="24%" alt="Portfolio"></a> <a href="https://github.com/Saimadhav16/oa-sense-ai-project"><img src="cinema/recent2.svg" width="24%" alt="OA Sense • Project"></a> <a href="https://github.com/Saimadhav16/oa-sense-ai"><img src="cinema/recent3.svg" width="24%" alt="oa sense ai"></a>
 
-My long-term ambition is to build useful technology products and grow the MADX Technologies vision.
+<h2>Top on GitHub</h2>
 
-Building technology with purpose.
+<a href="https://github.com/Saimadhav16/StyleSense-AI-Fashion-Recommendation"><img src="cinema/top0.svg" width="24%" alt="StyleSense AI"></a> <a href="https://github.com/Saimadhav16/MADX-Runway"><img src="cinema/top1.svg" width="24%" alt="MADX Runway"></a> <a href="https://github.com/Saimadhav16/Saimadhav16.github.io"><img src="cinema/top2.svg" width="24%" alt="Portfolio"></a> <a href="https://github.com/Saimadhav16/oa-sense-ai-project"><img src="cinema/top3.svg" width="24%" alt="OA Sense • Project"></a>
 
-## About
+<h2 id="episodes">Episodes</h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="Animated Git-style learning timeline; hashes are decorative and are not actual GitHub commits." width="100%"></picture>
+<table><thead><tr><th>Episode</th><th>Title</th><th>Logline</th><th>Stars</th></tr></thead><tbody><tr><td>S1 · E1</td><td><a href="https://github.com/Saimadhav16/Saimadhav16">Saimadhav16</a></td><td>My Developer Profile</td><td>0</td></tr><tr><td>S1 · E2</td><td><a href="https://github.com/Saimadhav16/MADX-Runway">MADX-Runway</a></td><td>Digital fashion and virtual try-on</td><td>0</td></tr><tr><td>S1 · E3</td><td><a href="https://github.com/Saimadhav16/Saimadhav16.github.io">Saimadhav16.github.io</a></td><td>My developer portfolio</td><td>0</td></tr><tr><td>S1 · E4</td><td><a href="https://github.com/Saimadhav16/oa-sense-ai-project">oa-sense-ai-project</a></td><td>AI-assisted early osteoarthritis risk screening system using computer vision and machine learning.</td><td>0</td></tr><tr><td>S1 · E5</td><td><a href="https://github.com/Saimadhav16/oa-sense-ai">oa-sense-ai</a></td><td>AI-Assisted Early Osteoarthritis Risk Screening System</td><td>0</td></tr><tr><td>S1 · E6</td><td><a href="https://github.com/Saimadhav16/StyleSense-AI-Fashion-Recommendation">StyleSense-AI-Fashion-Recommendation</a></td><td>AI-powered fashion recommendation system using Groq LLaMA 3.3 70B</td><td>2</td></tr></tbody></table>
 
-## Technology stack
+<h2>Cast</h2>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/technology-dark.svg"><img src="profile/cards/technology-light.svg" alt="Animated technology tiles: Java, Python, C, JavaScript, HTML5, CSS3, React, MySQL, Git, GitHub, VS Code, SAP ABAP Cloud, Power BI." width="100%"></picture>
+<p align="center"><img width="60%" src="https://skillicons.dev/icons?i=java,mysql,html,css,js,react,python,git" alt="Java, MySQL, HTML, CSS, JavaScript, React, Python, Git"></p>
 
-## GitHub statistics and languages
+<h2>Ratings</h2>
 
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/statistics-dark.svg"><img src="profile/cards/statistics-light.svg" alt="Live GitHub statistics with measurement periods." width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="100-square programming language distribution from public repository code sizes." width="49%"></picture>
-</p>
+<table><thead><tr><th>Contributions (year)</th><th>Current streak</th><th>Best (year)</th><th>Stars</th><th>Public originals</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>0</td><td>2</td><td>6</td></tr></tbody></table>
 
-## Contributions
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contributions-dark.svg"><img src="profile/cards/contributions-light.svg" alt="Full yearly GitHub contribution calendar with current and longest streaks." width="100%"></picture>
-
-## Selected work
-
-<p align="center"><a href="https://github.com/Saimadhav16/oa-sense-ai-project"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" alt="OA-Sense AI: AI-assisted multimodal system for early screening of osteoarthritis risk markers. Stack: React, TypeScript, Python, MediaPipe Pose, ML." width="49%"></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" alt="Online Food Ordering: A web application focused on the online food-ordering experience." width="49%"></picture></p>
-
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" alt="Food Recipe Rating: Machine-learning project exploring recipe data and rating patterns. Stack: Python, Pandas, NumPy, Scikit-learn." width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" alt="MADX Technologies: A technology brand concept exploring AI products, developer tools and automation." width="49%"></picture></p>
-
-## MADX Technologies
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/branding-dark.svg"><img src="profile/cards/branding-light.svg" alt="MADX Technologies / Intelligence Beyond Limits / Think beyond limits. Build beyond expectations." width="100%"></picture>
-
-## Contact
-
-<p align="center">
-<a href="https://github.com/Saimadhav16"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contact-github-dark.svg"><img src="profile/cards/contact-github-light.svg" alt="GitHub profile @Saimadhav16" width="32%"></picture></a>
-<a href="https://linkedin.com/in/saimadhav-nooka-6689a8304"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contact-linkedin-dark.svg"><img src="profile/cards/contact-linkedin-light.svg" alt="LinkedIn profile" width="32%"></picture></a>
-<a href="mailto:nookasaimadhav@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/contact-email-dark.svg"><img src="profile/cards/contact-email-light.svg" alt="Email Nooka Sai Madhav" width="32%"></picture></a>
-</p>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="Animated terminal footer: Everything up-to-date. MADX Technologies." width="100%"></picture>
+<sub>Updated 2027-01-02 UTC · Active public non-forks · MADX Technologies</sub>
