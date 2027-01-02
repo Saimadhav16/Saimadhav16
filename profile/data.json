@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2027-01-01T14:59:41.502Z",
+  "fetchedAt": "2027-01-02T13:46:51.142Z",
   "username": "Saimadhav16",
   "period": {
     "year": 2027,
     "from": "2027-01-01",
-    "to": "2027-01-01"
+    "to": "2027-01-02"
   },
   "statistics": {
     "commits": 0,
@@ -20,6 +20,10 @@
     "days": [
       {
         "date": "2027-01-01",
+        "count": 0
+      },
+      {
+        "date": "2027-01-02",
         "count": 0
       }
     ]
